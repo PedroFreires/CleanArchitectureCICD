@@ -6,7 +6,7 @@ public class AdicionarAFazerCasoDeUso {
         this.aFazerRepository = aFazerRepository;
     }
 
-    void adicionarAFazer(String titulo) {
+    public void adicionarAFazer(String titulo) {
         AFazer novoAFazer = new AFazer(0, titulo, false);
         aFazerRepository.adicionar(novoAFazer);
     }
