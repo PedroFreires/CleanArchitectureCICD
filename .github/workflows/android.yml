@@ -2,9 +2,9 @@ name: Android CI/CD
 
 on:
   push:
-    branches: [ "main" ] # Roda sempre que enviar para a main
+    branches: [ "master" ] # Roda sempre que enviar para a main
   pull_request:
-    branches: [ "main" ]
+    branches: [ "master" ]
 
 jobs:
   build:
